@@ -3,13 +3,13 @@
   "description": "minos desktop on Ubuntu 26.04 LTS",
   "versions": [
     {
-      "version": "2026.11.25.0910",
+      "version": "2026.12.01.0250",
       "providers": [
         {
           "name": "virtualbox",
-          "url": "https://github.com/minos-org/packers/releases/download/2026.11.25/minos-desktop-26.04.box",
+          "url": "https://github.com/minos-org/packers/releases/download/2026.12.01/minos-desktop-26.04.box",
           "checksum_type": "sha256",
-          "checksum": "7ed2051b954869712a6da34517901f1c6764a1dc5e13d3558a4794d85dfc05f9",
+          "checksum": "a0080f5553516b548a1b56d6e32ed0056774b1cee189061dcce499c146c50ebb",
           "architecture": "amd64",
           "default_architecture": true
         }

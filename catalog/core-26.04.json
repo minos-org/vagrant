@@ -3,13 +3,13 @@
   "description": "minos core on Ubuntu 26.04 LTS",
   "versions": [
     {
-      "version": "2026.11.25.0910",
+      "version": "2026.12.01.0250",
       "providers": [
         {
           "name": "virtualbox",
-          "url": "https://github.com/minos-org/packers/releases/download/2026.11.25/minos-core-26.04.box",
+          "url": "https://github.com/minos-org/packers/releases/download/2026.12.01/minos-core-26.04.box",
           "checksum_type": "sha256",
-          "checksum": "91c41e89f8480b49972cdee6ae241276104cc75883fe989d82e4a88d97b69a72",
+          "checksum": "939b646a696bdaf7af541c9c921aa5e9f6cfa7594901e354fb403fbfcb9882d8",
           "architecture": "amd64",
           "default_architecture": true
         }
