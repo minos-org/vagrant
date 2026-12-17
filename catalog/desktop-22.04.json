@@ -3,13 +3,13 @@
   "description": "minos desktop on Ubuntu 22.04 LTS",
   "versions": [
     {
-      "version": "2026.12.10.0338",
+      "version": "2026.12.17.1400",
       "providers": [
         {
           "name": "virtualbox",
-          "url": "https://github.com/minos-org/packers/releases/download/2026.12.10/minos-desktop-22.04.box",
+          "url": "https://github.com/minos-org/packers/releases/download/2026.12.17/minos-desktop-22.04.box",
           "checksum_type": "sha256",
-          "checksum": "74941e14a369b2502d4e9ce8c6fbc86cf6b5fc8bb64e22da37992d33b588fe7c",
+          "checksum": "20fb471328e267726922bd209f32fc030fc8c199aba7648a292cd5fa633de8f1",
           "architecture": "amd64",
           "default_architecture": true
         }

@@ -3,13 +3,13 @@
   "description": "minos core on Ubuntu 22.04 LTS",
   "versions": [
     {
-      "version": "2026.12.10.0338",
+      "version": "2026.12.17.1400",
       "providers": [
         {
           "name": "virtualbox",
-          "url": "https://github.com/minos-org/packers/releases/download/2026.12.10/minos-core-22.04.box",
+          "url": "https://github.com/minos-org/packers/releases/download/2026.12.17/minos-core-22.04.box",
           "checksum_type": "sha256",
-          "checksum": "db0ed2a03333d25cb184281710cdcbc39ec2cff90c2aef11585ee6edf9038478",
+          "checksum": "6d90c4601605f1be58cfa95586813439ec90ee4eaaf3f8e68a5108eb4e27fe5f",
           "architecture": "amd64",
           "default_architecture": true
         }
