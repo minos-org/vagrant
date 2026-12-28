@@ -3,13 +3,13 @@
   "description": "minos desktop on Ubuntu 24.04 LTS",
   "versions": [
     {
-      "version": "2026.12.21.2016",
+      "version": "2026.12.28.2121",
       "providers": [
         {
           "name": "virtualbox",
-          "url": "https://github.com/minos-org/packers/releases/download/2026.12.21/minos-desktop-24.04.box",
+          "url": "https://github.com/minos-org/packers/releases/download/2026.12.28/minos-desktop-24.04.box",
           "checksum_type": "sha256",
-          "checksum": "2925c1be3576de31a0240679519dc6269b49e578bcb7c9cf60fd3c3421377ee2",
+          "checksum": "a7ebf7c2978fe43dd9a90c921fb2263a92ef3985065e9337e771289d2eba5b4f",
           "architecture": "amd64",
           "default_architecture": true
         }
